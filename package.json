@@ -1,0 +1,26 @@
+{
+  "name": "jacqueline-gutierrez-web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3002",
+    "build": "next build",
+    "start": "next start",
+    "imagenes": "node scripts/optimizar-imagenes.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "0.468.0",
+    "next": "16.5.3",
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.2",
+    "@types/react": "19.0.2",
+    "@types/react-dom": "19.0.2",
+    "postcss": "8.5.35",
+    "sharp": "0.35.6",
+    "tailwindcss": "3.4.17",
+    "typescript": "5.7.2"
+  }
+}

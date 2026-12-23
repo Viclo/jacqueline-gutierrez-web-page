@@ -1,0 +1,3 @@
+Copia aquí las fotos pesadas (JPG, PNG, HEIC no) y ejecuta: npm run imagenes
+Se generan versiones WebP livianas en public/images con el mismo nombre.
+Los originales no se suben al repositorio.

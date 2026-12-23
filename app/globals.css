@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-white font-sans text-[17px] leading-relaxed text-cafe antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 3px solid #812d50;
+    outline-offset: 3px;
+  }
+
+  .bg-borgona :focus-visible {
+    outline-color: #fff;
+  }
+
+  ::selection {
+    background: #812d50;
+    color: #fff;
+  }
+}
+
+@layer components {
+  .contenedor {
+    @apply mx-auto w-full max-w-[1296px] px-5 sm:px-7;
+  }
+
+  .t1 {
+    @apply font-titulo font-normal tracking-[-0.01em] text-borgona;
+    font-size: clamp(2.7rem, 5.1vw, 4.65rem);
+    line-height: 1.08;
+  }
+
+  .t2 {
+    @apply font-titulo font-normal text-borgona;
+    font-size: clamp(2rem, 3.4vw, 3rem);
+    line-height: 1.15;
+  }
+
+  .t3 {
+    @apply font-titulo text-[1.6rem] font-normal leading-tight text-borgona;
+  }
+
+  .boton {
+    @apply inline-flex min-h-[52px] items-center justify-center rounded px-7 py-3 text-center font-semibold leading-snug transition-colors duration-200;
+  }
+
+  .boton-principal {
+    @apply bg-borgona text-white hover:bg-vino;
+  }
+
+  .boton-claro {
+    @apply bg-white text-borgona hover:bg-vino hover:text-white;
+  }
+
+  .enlace {
+    @apply font-semibold text-borgona underline decoration-1 underline-offset-[5px] hover:text-vino hover:decoration-2;
+  }
+
+  .pendiente {
+    @apply flex items-center justify-center text-center text-base text-cafe;
+  }
+
+  .prosa h2 {
+    @apply mt-11 scroll-mt-28 font-titulo text-[1.6rem] leading-tight text-borgona;
+  }
+
+  .prosa p,
+  .prosa ul {
+    @apply mt-3;
+  }
+
+  .prosa ul {
+    @apply list-disc space-y-1.5 pl-5 marker:text-dorado;
+  }
+}
+
+/* Deja libre el pie de página por encima de la barra fija en celulares. */
+@media (max-width: 1023px) {
+  body {
+    padding-bottom: 80px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  * {
+    transition-duration: 0.01ms !important;
+  }
+}
