@@ -8,7 +8,7 @@ import { site } from "@/lib/site";
 export function FotoPendiente({ className = "" }: { className?: string }) {
   return (
     <span className={`absolute flex items-center justify-center text-center ${className}`}>
-      {site.enPreparacion ? (
+      {site.mostrarPendientes ? (
         <span className="max-w-[9rem] text-balance text-base leading-snug">Foto pendiente por subir</span>
       ) : (
         <Image src="/logo/marca-ciruela.svg" alt="" width={178} height={250} className="h-[58%] w-auto opacity-80" />

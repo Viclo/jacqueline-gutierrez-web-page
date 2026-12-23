@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { site } from "@/lib/site";
+import { site, whatsappHref } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Política de privacidad",
@@ -7,9 +7,9 @@ export const metadata: Metadata = {
 };
 
 export default function Privacidad() {
-  const correo = (
-    <a href={`mailto:${site.correo}`} className="enlace break-words">
-      {site.correo}
+  const whatsapp = (
+    <a href={whatsappHref("Hola, tengo una consulta sobre mis datos personales.")} target="_blank" rel="noopener noreferrer" className="enlace">
+      {site.telefono}
     </a>
   );
 
@@ -25,21 +25,21 @@ export default function Privacidad() {
 
         <h2>Quién es responsable de tus datos</h2>
         <p>
-          {site.nombreComercial}{site.razonSocial ? `, razón social ${site.razonSocial}` : null}{site.nit ? `, NIT ${site.nit}` : null}, con domicilio en {site.direccion}, {site.referencia}, {site.ciudad}, {site.pais}. Teléfono{" "}
-          {site.telefono}, correo {correo}.
+          {site.nombreComercial}{site.razonSocial ? `, razón social ${site.razonSocial}` : null}{site.nit ? `, NIT ${site.nit}` : null}, con domicilio en {site.direccion}, {site.referencia}, {site.ciudad}, {site.pais}. Teléfono y WhatsApp{" "}
+          {whatsapp}.
         </p>
 
         <h2>Qué datos recopilamos</h2>
         <ul>
-          <li>Datos de contacto: nombre, número de teléfono y, si nos lo das, correo electrónico.</li>
-          <li>El contenido de los mensajes que nos envías por WhatsApp, Facebook, Instagram o correo.</li>
+          <li>Datos de contacto: nombre y número de teléfono.</li>
+          <li>El contenido de los mensajes que nos envías por WhatsApp, Facebook, Instagram o TikTok.</li>
           <li>Datos de tus citas: fecha, tratamiento consultado o realizado y pagos.</li>
           <li>
             Datos de salud que compartes para tu evaluación, como antecedentes, alergias, medicamentos o embarazo, y fotografías de la zona a
             tratar si las autorizas.
           </li>
         </ul>
-        <p>Esta página no tiene formularios ni cuentas de usuario, y no usa cookies de publicidad ni de seguimiento. El mapa de Google se carga solo si presionas “Ver el mapa”.</p>
+        <p>Esta página no tiene formularios ni cuentas de usuario, y no usa cookies de publicidad ni de seguimiento. Las páginas con dirección muestran un mapa de Google, que puede recibir datos como tu dirección IP y guardar sus propias cookies.</p>
 
         <h2>Para qué los usamos</h2>
         <ul>
@@ -78,13 +78,13 @@ export default function Privacidad() {
 
         <h2>Tus derechos</h2>
         <p>
-          Puedes pedir acceso a tus datos, corregirlos, eliminarlos o retirar un consentimiento que nos hayas dado. Escríbenos a {correo} o por
-          WhatsApp al {site.telefono}. Podemos pedirte que confirmes tu identidad antes de responder.
+          Puedes pedir acceso a tus datos, corregirlos, eliminarlos o retirar un consentimiento que nos hayas dado. Escríbenos por
+          WhatsApp al {whatsapp} o visítanos en nuestra dirección. Podemos pedirte que confirmes tu identidad antes de responder.
         </p>
 
         <h2 id="eliminacion-de-datos">Cómo pedir la eliminación de tus datos</h2>
         <p>
-          Envía un mensaje a {correo} o al WhatsApp {site.telefono} con el texto “Eliminar mis datos” e indica tu nombre y el número desde el que
+          Envía un mensaje al WhatsApp {whatsapp} con el texto “Eliminar mis datos” e indica tu nombre y el número desde el que
           nos escribiste. Te confirmaremos la eliminación en un plazo máximo de 30 días. Si debemos conservar algún dato por obligación legal,
           te diremos cuál y por cuánto tiempo.
         </p>

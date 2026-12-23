@@ -1,12 +1,14 @@
 /**
  * DATOS DEL NEGOCIO
- * Toda la web lee la información desde aquí. Los campos marcados con "EJEMPLO"
- * todavía son falsos. Cuando los reemplaces, cambia `enPreparacion` a false:
- * se quita el aviso superior y se ocultan los espacios sin foto o sin texto. Nombre, dirección y teléfono deben coincidir
- * con los documentos que se presentan a Meta.
+ * Toda la web lee la información desde aquí. Los campos marcados con "PENDIENTE"
+ * todavía faltan. Nombre, dirección y teléfono deben coincidir con los
+ * documentos que se presentan a Meta.
+ *
+ * `mostrarPendientes`: true muestra los espacios de fotos y textos que faltan
+ * ("Foto pendiente por subir"). En false se ocultan o se reemplazan por el logo.
  */
 export const site = {
-  enPreparacion: true,
+  mostrarPendientes: false,
 
   nombre: "Jacqueline Gutierrez", // la profesional
   nombreComercial: "Centro de Estética Jacqueline Gutierrez", // el negocio, igual que en Google y Meta
@@ -14,11 +16,10 @@ export const site = {
   rubro: "Centro de estética",
   razonSocial: "", // PENDIENTE: igual al documento legal. Vacía no se muestra
   nit: "", // PENDIENTE: vacío no se muestra
-  url: "https://www.ejemplo.com", // EJEMPLO: dominio final, sin barra al final
+  url: "https://jacqueline-gutierrez.nexiacrm.com", // sin barra al final
 
   telefono: "+591 62677444",
   whatsapp: "59162677444", // solo números, con código de país
-  correo: "contacto@ejemplo.com", // EJEMPLO
 
   direccion: "Av. Uyuni #1217, esquina Guillermo Vizcarra",
   referencia: "Edificio V y V, planta baja",
@@ -39,9 +40,9 @@ export const site = {
 
   // Déjalos vacíos si no existen y no se mostrarán.
   redes: {
-    facebook: "",
-    instagram: "",
-    tiktok: "",
+    facebook: "https://www.facebook.com/JaquelineGFisio/",
+    instagram: "https://www.instagram.com/clinica.de.estetica.jacqueline/",
+    tiktok: "https://www.tiktok.com/@jacquelinedermoestetica",
   },
 
   // Se muestra en "Sobre Jacqueline". No agregar títulos sin respaldo.

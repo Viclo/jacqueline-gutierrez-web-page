@@ -51,7 +51,6 @@ const datosNegocio = {
   description: descripcion,
   url: site.url,
   telephone: site.telefono,
-  email: site.correo,
   image: `${site.url}/opengraph-image.jpg`,
   address: {
     "@type": "PostalAddress",
@@ -61,6 +60,7 @@ const datosNegocio = {
   },
   geo: { "@type": "GeoCoordinates", latitude: site.coordenadas.lat, longitude: site.coordenadas.lng },
   hasMap: site.mapa,
+  sameAs: Object.values(site.redes).filter(Boolean),
   openingHoursSpecification: site.horarios.flatMap(({ iso }) =>
     iso ? [{ "@type": "OpeningHoursSpecification", dayOfWeek: iso.dias, opens: iso.abre, closes: iso.cierra }] : [],
   ),
@@ -73,11 +73,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <a href="#contenido" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:bg-white focus:px-4 focus:py-2">
           Ir al contenido
         </a>
-        {site.enPreparacion ? (
-          <p className="bg-cafe px-4 py-2 text-center text-sm leading-snug text-white">
-            Sitio en preparación. El correo es un dato de ejemplo y faltan textos y fotos por aprobar.
-          </p>
-        ) : null}
         <Header grupos={menuTratamientos} />
         <main id="contenido">{children}</main>
         <Footer />

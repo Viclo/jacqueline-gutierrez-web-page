@@ -82,9 +82,9 @@ export default async function PaginaTratamiento({ params }: Props) {
           </ul>
           {t.nota ? <p className="mt-5 max-w-[36em]">{t.nota}</p> : null}
         </div>
-        {t.zonas.length || t.duracion || site.enPreparacion ? (
+        {t.zonas.length || t.duracion || site.mostrarPendientes ? (
           <aside className="h-fit rounded-lg bg-crema p-7 pb-9 lg:p-9">
-            {t.zonas.length || site.enPreparacion ? (
+            {t.zonas.length || site.mostrarPendientes ? (
               <>
                 <h2 className="t3">Zonas de aplicación</h2>
                 <ul className="mt-3.5">
@@ -96,7 +96,7 @@ export default async function PaginaTratamiento({ params }: Props) {
                 </ul>
               </>
             ) : null}
-            {t.duracion || site.enPreparacion ? (
+            {t.duracion || site.mostrarPendientes ? (
               <>
                 <h2 className="t3 mt-5">Duración</h2>
                 <p className="mt-2">{t.duracion ?? "[POR APROBAR]"}</p>

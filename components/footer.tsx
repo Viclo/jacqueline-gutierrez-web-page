@@ -1,10 +1,10 @@
 import Link from "next/link";
 import { Logo } from "@/components/logo";
+import { RedesSociales } from "@/components/redes-sociales";
 import { navItems, site, telHref, whatsappHref } from "@/lib/site";
 import { categorias } from "@/lib/tratamientos";
 
 export function Footer() {
-  const redes = Object.entries(site.redes).filter(([, url]) => url);
   const item = "w-fit py-1 hover:underline hover:underline-offset-4";
 
   return (
@@ -14,6 +14,7 @@ export function Footer() {
           <Logo tono="dorado" grande />
           <p className="mt-5 max-w-[19rem] font-semibold">{site.nombreComercial}</p>
           <p className="mt-1.5 max-w-[19rem]">Fisioterapia dermatofuncional y estética facial, corporal e íntima en {site.ciudad}.</p>
+          <RedesSociales claro className="mt-6" />
         </div>
         <nav aria-label="Tratamientos" className="flex flex-col">
           {categorias.map((c) => (
@@ -34,11 +35,6 @@ export function Footer() {
           <Link href="/politica-de-cookies" className={item}>
             Política de cookies
           </Link>
-          {redes.map(([red, url]) => (
-            <a key={red} href={url} target="_blank" rel="noopener noreferrer" className={`${item} capitalize`}>
-              {red}
-            </a>
-          ))}
         </nav>
         <address className="flex flex-col not-italic">
           <span className="py-1">
@@ -53,9 +49,6 @@ export function Footer() {
           </a>
           <a href={whatsappHref()} target="_blank" rel="noopener noreferrer" className={item}>
             WhatsApp: {site.telefono}
-          </a>
-          <a href={`mailto:${site.correo}`} className={item}>
-            {site.correo}
           </a>
         </address>
       </div>

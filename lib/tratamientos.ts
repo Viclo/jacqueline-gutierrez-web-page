@@ -25,7 +25,7 @@ export type Tratamiento = {
   preguntas: { p: string; r: string }[];
   relacionados: string[];
   mensaje: string;
-  /** Sin figura se muestra "Foto pendiente por subir" mientras el sitio está en preparación. */
+  /** Sin figura se muestra "Foto pendiente por subir" si `mostrarPendientes` está activo. */
   figura?: Figura;
 };
 

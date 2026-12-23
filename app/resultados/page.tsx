@@ -37,7 +37,7 @@ export default function Resultados() {
               );
             })}
           </ul>
-        ) : site.enPreparacion ? (
+        ) : site.mostrarPendientes ? (
           <div className="mx-auto max-w-3xl">
             <Comparador />
           </div>

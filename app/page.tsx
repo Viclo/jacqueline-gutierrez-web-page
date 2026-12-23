@@ -86,7 +86,7 @@ export default function Inicio() {
         <Destacados lista={lista} />
       </section>
 
-      {caso || site.enPreparacion ? (
+      {caso || site.mostrarPendientes ? (
         <section className="bg-crema py-16 lg:py-[104px]">
           <div className="contenedor grid items-center gap-10 lg:grid-cols-[1fr_1.55fr] lg:gap-[72px]">
             <div>
@@ -108,10 +108,10 @@ export default function Inicio() {
           <div className="relative h-[380px] overflow-hidden rounded-lg lg:h-[560px]">
             <Image src={site.fotoConsultorio} alt={`Consultorio del ${site.nombreComercial}`} fill sizes="(min-width: 1024px) 540px, 100vw" className="object-cover" />
           </div>
-        ) : site.enPreparacion ? (
+        ) : site.mostrarPendientes ? (
           <div className="pendiente h-[300px] rounded-lg bg-crema lg:h-[560px]">Foto del consultorio</div>
         ) : null}
-        <div className={!site.fotoConsultorio && !site.enPreparacion ? "lg:col-span-2" : ""}>
+        <div className={!site.fotoConsultorio && !site.mostrarPendientes ? "lg:col-span-2" : ""}>
           <h2 className="t2">Primero la valoración, después el tratamiento</h2>
           <p className="mt-5 max-w-[36em]">
             {site.nombre} es {site.profesion.toLowerCase()} en {site.ciudad}. Antes de recomendarte un equipo, conoce tu caso, tus objetivos y tus

@@ -16,10 +16,10 @@ export default function Cookies() {
         <p>Última actualización: {site.politicaActualizada}</p>
         <p>Las cookies son archivos pequeños que una página guarda en tu navegador para recordar información.</p>
         <h2>Qué cookies usamos</h2>
-        <p>Hoy esta página no guarda cookies propias, ni de analítica ni de publicidad. Por eso no te pedimos consentimiento al entrar.</p>
+        <p>Hoy esta página no guarda cookies propias, ni de analítica ni de publicidad.</p>
         <h2>Mapa de Google</h2>
         <p>
-          El mapa no se carga hasta que presionas “Ver el mapa”. Al hacerlo, Google puede guardar cookies y recibir datos como tu dirección IP, según sus
+          Las páginas Inicio, Sobre Jacqueline y Contacto muestran un mapa de Google. Al cargarlo, Google puede guardar cookies y recibir datos como tu dirección IP, según sus
           propias políticas.
         </p>
         <h2>Enlaces a WhatsApp</h2>

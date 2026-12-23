@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { Logo } from "@/components/logo";
+import { RedesSociales } from "@/components/redes-sociales";
 import { navItems, site, whatsappHref } from "@/lib/site";
 
 type Grupo = { id: string; nombre: string; items: { slug: string; nombre: string }[] };
@@ -160,6 +161,7 @@ export function Header({ grupos }: { grupos: Grupo[] }) {
               </li>
             ))}
           </ul>
+          <RedesSociales className="mt-6" />
         </nav>
       ) : null}
     </header>

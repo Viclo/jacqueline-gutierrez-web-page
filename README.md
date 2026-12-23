@@ -13,7 +13,7 @@ Abre http://localhost:3002 (KUNA usa el 3001).
 
 ## Dónde se edita cada cosa
 
-- `lib/site.ts`: nombre, dirección, teléfono, correo, horarios, mapa, NIT, dominio, redes, formación y foto del consultorio.
+- `lib/site.ts`: nombre, dirección, teléfono, horarios, mapa, NIT, dominio, redes, formación y foto del consultorio.
 - `lib/tratamientos.ts`: categorías, los 14 tratamientos, sus fotos, sus mensajes de WhatsApp y los destacados del inicio.
 - `lib/resultados.ts`: fotos de antes y después. Solo reales y con autorización.
 - `app/politica-de-privacidad` y `app/politica-de-cookies`: textos legales.
@@ -23,13 +23,12 @@ Abre http://localhost:3002 (KUNA usa el 3001).
 
 En `lib/site.ts`:
 
-- [ ] Correo real
 - [ ] Razón social y NIT, iguales a los documentos presentados a Meta
-- [ ] Dominio final en `url`
-- [ ] Formación, foto del consultorio y redes (opcionales)
-- [ ] `enPreparacion: false`
+- [x] Dominio final en `url`
+- [ ] Formación y foto del consultorio (opcionales)
+- [x] `mostrarPendientes: false`
 
-Con `enPreparacion: false` se quita el aviso superior y desaparecen los espacios sin contenido
+Con `mostrarPendientes: false` desaparecen los espacios sin contenido
 (antes y después, foto del consultorio, formación y duración de las sesiones).
 
 Jacqueline debe revisar y aprobar los textos de `lib/tratamientos.ts` y la política de privacidad.

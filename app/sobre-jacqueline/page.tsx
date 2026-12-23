@@ -60,7 +60,7 @@ export default function Sobre() {
             Ver tratamientos
           </Link>
         </div>
-        {site.formacion.length || site.enPreparacion ? (
+        {site.formacion.length || site.mostrarPendientes ? (
           <div>
             <h2 className="t2">Formación y especialidades</h2>
             <ul className="mt-5 border-b border-nude">

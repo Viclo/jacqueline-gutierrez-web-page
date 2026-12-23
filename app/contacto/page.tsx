@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Mapa } from "@/components/mapa";
+import { RedesSociales } from "@/components/redes-sociales";
 import { site, telHref, whatsappHref } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -60,17 +61,15 @@ export default function Contacto() {
                 {site.telefono}
               </a>
             </Dato>
-            <Dato titulo="Correo">
-              <a href={`mailto:${site.correo}`} className="enlace break-words">
-                {site.correo}
-              </a>
-            </Dato>
             <Dato titulo="Horarios">
               {site.horarios.map((h) => (
                 <span key={h.dias} className="block">
                   {h.dias}: {h.horas}
                 </span>
               ))}
+            </Dato>
+            <Dato titulo="Redes sociales">
+              <RedesSociales />
             </Dato>
             {site.razonSocial || site.nit ? (
               <Dato titulo="Datos legales">
